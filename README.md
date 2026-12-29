@@ -222,6 +222,9 @@
 
 ## Kotlin 
 
+- [YuKongA/Mishka](https://github.com/YuKongA/Mishka) - [Android] A mihomo GUI
+- [compose-miuix-ui/miuix-skills](https://github.com/compose-miuix-ui/miuix-skills) - Agent skills for building Miuix UIs
+- [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) - HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root
 - [Ianzb/MiuixGuiTemplate](https://github.com/Ianzb/MiuixGuiTemplate) - 
 - [boxproxy/com.box.app](https://github.com/boxproxy/com.box.app) - 
 - [xchacha20-poly1305/husi](https://github.com/xchacha20-poly1305/husi) - Husi is a multiplatform proxy and VPN client and dashboard.
@@ -303,7 +306,7 @@
 - [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) - A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
 - [Nagikun0/CZero](https://github.com/Nagikun0/CZero) - A system cache cleaning and optimisation module made just for Android.
 - [nidhinjs/prompt-master](https://github.com/nidhinjs/prompt-master) - A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention
-- [liyupi/awesome-vibe-coding-websites](https://github.com/liyupi/awesome-vibe-coding-websites) - Vibe coding website templates, UI components & 60fps motion effects: 1,100+ original live demos built by 17 AI models (Claude, GPT, Gemini, GLM, DeepSeek, Kimi, Grok, MiniMax) with prompts, shadcn/ui 
+- [liyupi/awesome-vibe-coding-websites](https://github.com/liyupi/awesome-vibe-coding-websites) - Vibe coding library: 1010+ AI website templates, 160+ shadcn React & Tailwind UI components, 140+ 60fps motion & video effects & 80 free DESIGN.md design systems by 17 AI models (Claude, GPT, MiniMax,
 - [liyupi/yupi-skill](https://github.com/liyupi/yupi-skill) - 🐟 程序员鱼皮 Agent Skill｜把自己蒸馏成 AI 技能包，用我的思维方式和表达风格回答编程学习、求职面试、AI 编程、简历优化、技术选型、创业经验等问题。支持 Claude Code / Cursor / OpenClaw
 - [hujiayucc/LSPosed-Mod-Dev.skill](https://github.com/hujiayucc/LSPosed-Mod-Dev.skill) - 这是一个面向 LSPosed 模块开发 的低 Token Skill 包。它保留完整知识，但通过“启动版 + 按需知识库 + 模板 + 案例索引”的结构降低常驻上下文占用。
 - [ZeyuDong1/skill_forge_zy](https://github.com/ZeyuDong1/skill_forge_zy) - Not self-improving — a skill that learns from other (better, community-validated) public skills. Real-run + blind-judge validated selection/synthesis/deployment pipeline. Inspired by darwin-skill.
@@ -370,7 +373,7 @@
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) - Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills befo
 - [hashgraph-online/awesome-codex-plugins](https://github.com/hashgraph-online/awesome-codex-plugins) - A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace.  See live plugins at: https://hol.org/plugins/best-codex-plugins
 - [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) - A curated list of practical Codex skills for automating workflows across the Codex CLI and API.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [yydmq123456/job_skills](https://github.com/yydmq123456/job_skills) - 
 - [ithtelab/workbuddy-manager](https://github.com/ithtelab/workbuddy-manager) - 腾讯 CodeBuddy 账号池管理控制台，内置 OpenAI 兼容反代网关：扫码批量纳管账号、定时签到与保活、密钥分组分发、IP 与模型白名单、调用日志与用量统计；支持带签名校验的一键更新。
 - [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) - The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
@@ -429,7 +432,7 @@
 - [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust
 - [Tools-cx-app/kurumi-containerd](https://github.com/Tools-cx-app/kurumi-containerd) - 
 - [jub0t/Concat](https://github.com/jub0t/Concat) - The open-source CapCut alternative (with MCP).
-- [libracoder/kiri](https://github.com/libracoder/kiri) - Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
 - [Peteroooooooo/remote-control](https://github.com/Peteroooooooo/remote-control) - Account-free cross-platform remote desktop, terminal and AI Agent control (Windows, macOS, Linux, Android, iOS).
 - [Wcoom/honk-android](https://github.com/Wcoom/honk-android) - Honk (Linux eBPF transparent proxy) full-feature port for Android ARM64 (GKI 6.6+) with BoxProxy & embedded Doona WebUI
