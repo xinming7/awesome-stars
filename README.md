@@ -170,6 +170,7 @@
 
 ## JavaScript 
 
+- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) - The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero conf
 - [ZihangDong/toolknit-desktop](https://github.com/ZihangDong/toolknit-desktop) - 多功能工具箱 · 桌面端开源版 | 音视频/图片/PDF/AI 一站式处理
 - [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) - Home Assistant integration and dashboard card for low-latency camera streaming, powered by go2rtc
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) - A fancy self-hosted monitoring tool
@@ -225,7 +226,7 @@
 - [YuKongA/Mishka](https://github.com/YuKongA/Mishka) - [Android] A mihomo GUI
 - [compose-miuix-ui/miuix-skills](https://github.com/compose-miuix-ui/miuix-skills) - Agent skills for building Miuix UIs
 - [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) - HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root
-- [Ianzb/MiuixGuiTemplate](https://github.com/Ianzb/MiuixGuiTemplate) - 
+- [Ianzb/MiuixGuiTemplate](https://github.com/Ianzb/MiuixGuiTemplate) - MiuixGuiTemplate 是一个开箱即用的 LSPosed 模块模板，基于 libxposed API 102 与 Miuix Compose 组件库，提供一套完整的 Hook 二次封装接口与可复用 UI 组件，帮助你快速构建自己的 Xposed 模块。
 - [boxproxy/com.box.app](https://github.com/boxproxy/com.box.app) - 
 - [xchacha20-poly1305/husi](https://github.com/xchacha20-poly1305/husi) - Husi is a multiplatform proxy and VPN client and dashboard.
 - [Crabapple23/Communication-Key-Management](https://github.com/Crabapple23/Communication-Key-Management) - 使用 Shizuku / root 权限指定系统 通行密钥提供者 和 密码管理器
@@ -306,7 +307,7 @@
 - [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) - A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
 - [Nagikun0/CZero](https://github.com/Nagikun0/CZero) - A system cache cleaning and optimisation module made just for Android.
 - [nidhinjs/prompt-master](https://github.com/nidhinjs/prompt-master) - A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention
-- [liyupi/awesome-vibe-coding-websites](https://github.com/liyupi/awesome-vibe-coding-websites) - Vibe coding library: 1010+ AI website templates, 160+ shadcn React & Tailwind UI components, 140+ 60fps motion & video effects & 80 free DESIGN.md design systems by 17 AI models (Claude, GPT, MiniMax,
+- [liyupi/awesome-vibe-coding-websites](https://github.com/liyupi/awesome-vibe-coding-websites) - Vibe coding library: 1050+ AI website templates, 160+ shadcn React & Tailwind UI components, 140+ 60fps motion & video effects & 80 free DESIGN.md design systems by 17 AI models (Claude, GPT, MiniMax,
 - [liyupi/yupi-skill](https://github.com/liyupi/yupi-skill) - 🐟 程序员鱼皮 Agent Skill｜把自己蒸馏成 AI 技能包，用我的思维方式和表达风格回答编程学习、求职面试、AI 编程、简历优化、技术选型、创业经验等问题。支持 Claude Code / Cursor / OpenClaw
 - [hujiayucc/LSPosed-Mod-Dev.skill](https://github.com/hujiayucc/LSPosed-Mod-Dev.skill) - 这是一个面向 LSPosed 模块开发 的低 Token Skill 包。它保留完整知识，但通过“启动版 + 按需知识库 + 模板 + 案例索引”的结构降低常驻上下文占用。
 - [ZeyuDong1/skill_forge_zy](https://github.com/ZeyuDong1/skill_forge_zy) - Not self-improving — a skill that learns from other (better, community-validated) public skills. Real-run + blind-judge validated selection/synthesis/deployment pipeline. Inspired by darwin-skill.
@@ -373,7 +374,7 @@
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) - Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills befo
 - [hashgraph-online/awesome-codex-plugins](https://github.com/hashgraph-online/awesome-codex-plugins) - A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace.  See live plugins at: https://hol.org/plugins/best-codex-plugins
 - [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) - A curated list of practical Codex skills for automating workflows across the Codex CLI and API.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [yydmq123456/job_skills](https://github.com/yydmq123456/job_skills) - 
 - [ithtelab/workbuddy-manager](https://github.com/ithtelab/workbuddy-manager) - 腾讯 CodeBuddy 账号池管理控制台，内置 OpenAI 兼容反代网关：扫码批量纳管账号、定时签到与保活、密钥分组分发、IP 与模型白名单、调用日志与用量统计；支持带签名校验的一键更新。
 - [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) - The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
@@ -432,10 +433,10 @@
 - [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust
 - [Tools-cx-app/kurumi-containerd](https://github.com/Tools-cx-app/kurumi-containerd) - 
 - [jub0t/Concat](https://github.com/jub0t/Concat) - The open-source CapCut alternative (with MCP).
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
 - [Peteroooooooo/remote-control](https://github.com/Peteroooooooo/remote-control) - Account-free cross-platform remote desktop, terminal and AI Agent control (Windows, macOS, Linux, Android, iOS).
-- [Wcoom/honk-android](https://github.com/Wcoom/honk-android) - Honk (Linux eBPF transparent proxy) full-feature port for Android ARM64 (GKI 6.6+) with BoxProxy & embedded Doona WebUI
+- [Wcoom/honk-android](https://github.com/Wcoom/honk-android) - Honk (Linux eBPF transparent proxy) full-feature port for Android ARM64 (GKI 5.4+) with BoxProxy & embedded Doona WebUI
 - [smart-open/TraeWorkAssistant](https://github.com/smart-open/TraeWorkAssistant) - AI Work 助手 — Windows/Macos 桌面端 AI 应用多账号管理一体化工具。深度支持 Trae/ WorkBuddy / Qoder  /豆包 多应用：多账号签到、登录态一键切换、设备标识隔离、账号分组、积分看板、OpenAI 兼容 API 网关。数据全部本地存储。Tauri 2 + React + Rust。
 - [farion1231/cc-switch](https://github.com/farion1231/cc-switch) - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
 - [NextAgentX/qoder-trae-workbuddy-switch](https://github.com/NextAgentX/qoder-trae-workbuddy-switch) - WorkBuddy / Trae / Qoder国内和国际版账号切换桌面 App（Tauri），支持积分到期监控/签到/转Api。 WorkBuddy / Trae / Qoder domestic and international version account switching desktop app (Tauri), supports points expiration monitori
@@ -502,8 +503,8 @@
 - [AEtherside/skland-daily-attendance](https://github.com/AEtherside/skland-daily-attendance) - 使用 TypeScript 实现的森空岛自动签到，可以在多种 JS 运行环境使用
 - [DuskBotAI/duskbot](https://github.com/DuskBotAI/duskbot) - Free Grok Bot alternative that runs on your own models. Use the ChatGPT, Claude, or Grok subscription you already pay for, and get a team of bots each with its own memory and computer.
 - [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) - Open-source Grok Bot alternative with a virtual machine that bots can use
-- [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) - 白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 + 适配Muse和hermes等个人助手
-- [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV) - 一分钟搭建影视站，支持Docker等部署方式
+- [ZiChuanLan/Resource-radar](https://github.com/ZiChuanLan/Resource-radar) - 资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 + 适配Muse和hermes等个人助手
+- [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV) - Deploy a self-hosted video streaming site in one minute
 - [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha) - 本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git wo
 - [MetaCubeX/metacubexd](https://github.com/MetaCubeX/metacubexd) - Mihomo Dashboard, The Official One, XD
 - [coder/code-server](https://github.com/coder/code-server) - VS Code in the browser
@@ -523,7 +524,7 @@
 - [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) - ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free a
 - [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) - A context-compression plugin for month-long single sessions (billions of tokens)  and small context windows (a 100K context is enough), billion-context is all you need .
 - [upstash/context7](https://github.com/upstash/context7) - Context7 Platform -- Up-to-date docs for AI agents
-- [oomol-lab/open-connector](https://github.com/oomol-lab/open-connector) - Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.
+- [oomol-lab/open-connector](https://github.com/oomol-lab/open-connector) - Open-source auth gateway connecting 1800+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.
 - [21st-dev/magic-mcp](https://github.com/21st-dev/magic-mcp) - Give your agent taste. The 21st MCP server for your editor, formerly Magic MCP: find real UI with its code, show options, check the UI your agent wrote
 - [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) - Product specific Cloudflare MCP servers
 - [dingminhua/dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) - Connect locally signed-in WorkBuddy models to DeepSeek Harness with a read-only credits overview and model management.
