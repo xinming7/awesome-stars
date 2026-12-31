@@ -113,7 +113,6 @@
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review) - Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,
 - [xu20060420fan-cell/workbuddy2api-trae-qoder-minimax-panel](https://github.com/xu20060420fan-cell/workbuddy2api-trae-qoder-minimax-panel) - WorkBuddy / CodeBuddy / Trae / Qoder / MiniMax / 豆包 Doubao / 华为云 CodeArts 码道 多账号合集 → 统一 OpenAI 兼容网关 + Web 管理面板。账号池轮转、一键切号、断路冷却、会话粘性、全平台每日签到与保活、CodeArts 积分、成长任务一键完成，流式 + Responses API 适配。WorkBuddy2API 
 - [chenhg5/cc-connect](https://github.com/chenhg5/cc-connect) - Bridge local AI coding agents (Claude Code, Cursor, Gemini CLI, Codex) to messaging platforms (Feishu/Lark, DingTalk, Slack, Telegram, Discord, LINE, WeChat Work). Chat with your AI dev assistant from
-- [lionsoul2014/ip2region](https://github.com/lionsoul2014/ip2region) - Ip2region is an offline IP-to-Region localization library and IP data management framework with both IPv4 and IPv6 supports, 10-microsecond level query efficiency, xdb search client for many programmi
 - [yetone/magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 - [misakano7545/workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel) - 把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支
 - [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) - MCP Toolbox for Databases is an open source MCP server for databases.
@@ -149,6 +148,7 @@
 - [HChenX/HookTool](https://github.com/HChenX/HookTool) - 简易的 Hook 工具，旨在降低 Hook 编写复杂度
 - [zjw2017/FuckMiuiPasswords](https://github.com/zjw2017/FuckMiuiPasswords) - HyperOS LSPosed 模块：解锁小米「密码管理」的 Passkey 能力，让 Telegram / X 等第三方 App 可正常创建与登录通行密钥。
 - [vivibibi30/hyperpguard](https://github.com/vivibibi30/hyperpguard) - 在采集入口、本地存储、对外接口、网络出口四层，按应用给行为加开关（LSPosed）
+- [lionsoul2014/ip2region](https://github.com/lionsoul2014/ip2region) - Ip2region is an offline IP-to-Region localization library and IP data management framework with both IPv4 and IPv6 supports, 10-microsecond level query efficiency, xdb search client for many programmi
 - [kksimp/Mac.apk](https://github.com/kksimp/Mac.apk) - Mac.apk: Run Android apps natively on Apple Silicon Macs
 - [MANCrimSon/YouTube-ReVanced-Extended](https://github.com/MANCrimSon/YouTube-ReVanced-Extended) - Auto-built YouTube & YT Music (RVX/Morphe + VoT) with in-app updates. NonRoot APKs (Obtainium) and Root modules (Magisk/KernelSU/APatch).
 - [liuran001/WeChat-LiquidGlass](https://github.com/liuran001/WeChat-LiquidGlass) - 为微信和 QQ 打造的 iOS 26 风格液态玻璃底部导航栏
@@ -307,7 +307,7 @@
 - [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) - A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
 - [Nagikun0/CZero](https://github.com/Nagikun0/CZero) - A system cache cleaning and optimisation module made just for Android.
 - [nidhinjs/prompt-master](https://github.com/nidhinjs/prompt-master) - A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention
-- [liyupi/awesome-vibe-coding-websites](https://github.com/liyupi/awesome-vibe-coding-websites) - Vibe coding library: 1050+ AI website templates, 160+ shadcn React & Tailwind UI components, 140+ 60fps motion & video effects & 80 free DESIGN.md design systems by 17 AI models (Claude, GPT, MiniMax,
+- [liyupi/awesome-vibe-coding-websites](https://github.com/liyupi/awesome-vibe-coding-websites) - Vibe coding library: 1120+ AI website templates, 160+ shadcn React & Tailwind UI components, 150+ 60fps motion & video effects & 80 free DESIGN.md design systems by 17 AI models (Claude, GPT, MiniMax,
 - [liyupi/yupi-skill](https://github.com/liyupi/yupi-skill) - 🐟 程序员鱼皮 Agent Skill｜把自己蒸馏成 AI 技能包，用我的思维方式和表达风格回答编程学习、求职面试、AI 编程、简历优化、技术选型、创业经验等问题。支持 Claude Code / Cursor / OpenClaw
 - [hujiayucc/LSPosed-Mod-Dev.skill](https://github.com/hujiayucc/LSPosed-Mod-Dev.skill) - 这是一个面向 LSPosed 模块开发 的低 Token Skill 包。它保留完整知识，但通过“启动版 + 按需知识库 + 模板 + 案例索引”的结构降低常驻上下文占用。
 - [ZeyuDong1/skill_forge_zy](https://github.com/ZeyuDong1/skill_forge_zy) - Not self-improving — a skill that learns from other (better, community-validated) public skills. Real-run + blind-judge validated selection/synthesis/deployment pipeline. Inspired by darwin-skill.
@@ -435,7 +435,7 @@
 - [jub0t/Concat](https://github.com/jub0t/Concat) - The open-source CapCut alternative (with MCP).
 - [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
-- [Peteroooooooo/remote-control](https://github.com/Peteroooooooo/remote-control) - Account-free cross-platform remote desktop, terminal and AI Agent control (Windows, macOS, Linux, Android, iOS).
+- [Peteroooooooo/remote-control](https://github.com/Peteroooooooo/remote-control) - Account-free cross-platform remote desktop, terminal and AI Agent control (Windows, macOS, Linux, Android, iOS, HarmonyOS).
 - [Wcoom/honk-android](https://github.com/Wcoom/honk-android) - Honk (Linux eBPF transparent proxy) full-feature port for Android ARM64 (GKI 5.4+) with BoxProxy & embedded Doona WebUI
 - [smart-open/TraeWorkAssistant](https://github.com/smart-open/TraeWorkAssistant) - AI Work 助手 — Windows/Macos 桌面端 AI 应用多账号管理一体化工具。深度支持 Trae/ WorkBuddy / Qoder  /豆包 多应用：多账号签到、登录态一键切换、设备标识隔离、账号分组、积分看板、OpenAI 兼容 API 网关。数据全部本地存储。Tauri 2 + React + Rust。
 - [farion1231/cc-switch](https://github.com/farion1231/cc-switch) - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
@@ -448,7 +448,7 @@
 - [storytold/artcraft](https://github.com/storytold/artcraft) - ArtCraft is an intentional crafting engine for artists, designers, and filmmakers
 - [metasequoiaime/msime](https://github.com/metasequoiaime/msime) - 下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。
 - [Enginex0/tricky-addon-enhanced](https://github.com/Enginex0/tricky-addon-enhanced) - Enhanced fork of Tricky Addon - Update Target List with automatic target management, Xposed detection, and auto-fetch keybox
-- [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) - A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience
+- [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) - A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only.
 - [Seyud/device_faker](https://github.com/Seyud/device_faker) - 自定义配置Zygisk机型伪装
 - [Seyud/FreePPS](https://github.com/Seyud/FreePPS) - 启用搭载米系设备的公版 PPS 支持
 - [Hybrid-Mount/meta-hybrid_mount](https://github.com/Hybrid-Mount/meta-hybrid_mount) - Hybrid Mount Metamodule
@@ -503,7 +503,7 @@
 - [AEtherside/skland-daily-attendance](https://github.com/AEtherside/skland-daily-attendance) - 使用 TypeScript 实现的森空岛自动签到，可以在多种 JS 运行环境使用
 - [DuskBotAI/duskbot](https://github.com/DuskBotAI/duskbot) - Free Grok Bot alternative that runs on your own models. Use the ChatGPT, Claude, or Grok subscription you already pay for, and get a team of bots each with its own memory and computer.
 - [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) - Open-source Grok Bot alternative with a virtual machine that bots can use
-- [ZiChuanLan/Resource-radar](https://github.com/ZiChuanLan/Resource-radar) - 资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 + 适配Muse和hermes等个人助手
+- [ZiChuanLan/Resource-radar](https://github.com/ZiChuanLan/Resource-radar) - 资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离白嫖/抽奖/试用/推广 + Telegram 即时推送 + 适配Muse和hermes等个人助手
 - [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV) - Deploy a self-hosted video streaming site in one minute
 - [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha) - 本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git wo
 - [MetaCubeX/metacubexd](https://github.com/MetaCubeX/metacubexd) - Mihomo Dashboard, The Official One, XD
