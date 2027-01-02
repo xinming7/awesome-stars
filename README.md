@@ -85,7 +85,6 @@
 ## Dart 
 
 - [caochuankuan/PineVault](https://github.com/caochuankuan/PineVault) - 松匣（PineVault）— 离线优先的多端加密密码管理器，支持坚果云 WebDAV 同步与 KDBX 导入导出。
-- [appshubcc/Bettbox](https://github.com/appshubcc/Bettbox) - Another Better Network Toolbox
 - [liuchuancong/pure_live](https://github.com/liuchuancong/pure_live) - 纯粹直播:哔哩哔哩/虎牙/斗鱼/快手/抖音/网易cc/YY直播/Twitch直播/SOOP直播/M38自定义源应有尽有。
 - [UruhaLushia/sparxie](https://github.com/UruhaLushia/sparxie) - 
 - [bggRGjQaUbCoE/PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) - PiliPlus
@@ -121,6 +120,7 @@
 - [CHIZI-0618/sing-box](https://github.com/CHIZI-0618/sing-box) - The universal proxy platform
 - [TanakaLun/mihomo](https://github.com/TanakaLun/mihomo) - A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.
 - [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) - rules-dat for mihomo
+- [appshubcc/Bettbox](https://github.com/appshubcc/Bettbox) - Another Better Network Toolbox
 - [aahl/tgnas](https://github.com/aahl/tgnas) - TgNAS is an S3-compatible and WebDAV-capable gateway backed by Telegram storage and local SQLite metadata.
 - [komari-monitor/komari](https://github.com/komari-monitor/komari) - A simple server monitor tool.
 - [byJoey/yx-tools](https://github.com/byJoey/yx-tools) - 
@@ -135,7 +135,7 @@
 - [Snailclimb/xg-tech-diagrams](https://github.com/Snailclimb/xg-tech-diagrams) - 我的技术文章配图 Skills，支持多种绘图模型，支持 draw.io 和 svg 直出。内置 19 种风格、38 张样图，可在线或离线对比同一主题的不同画法。
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 - [jacky099jp/workbuddy-telegram-bridge](https://github.com/jacky099jp/workbuddy-telegram-bridge) - 让 WorkBuddy 在 Telegram 上活过来：你在 Telegram 私聊发讯息，由 WorkBuddy 本人（带完整工具与记忆的 Agent）回复，零第三方模型。含桥接程序 + WorkBuddy 技能包。
-- [LimpidMo/SvcHub](https://github.com/LimpidMo/SvcHub) - Termux / 二进制服务启动台：支持开机自启与保活、多种启停策略、二进制更新和 WebUI 聚合管理 | Launchpad for Termux and binary services: boot start, keep-alive, flexible start/stop and updates — all in one WebUI.
+- [LimpidMo/SvcHub](https://github.com/LimpidMo/SvcHub) - Termux / 二进制服务启动台：支持开机自启与保活、多种启停策略、二进制更新和 WebUI 聚合管理的模块 | Launchpad for Termux and binary services: boot start, keep-alive, flexible start/stop and updates — all in one module WebUI.
 - [1812z/APPLock-R](https://github.com/1812z/APPLock-R) - Recent tasks keep-alive enhancement in HyperOS
 - [bulianglin/psub](https://github.com/bulianglin/psub) - 利用CF Worker搭建的反代订阅转换工具
 - [5MayRain/SAM](https://github.com/5MayRain/SAM) - SmartDNS、AdGuardHome 和 mihomo 三种结合的模块，适用于Magisk 和 KernelSU
@@ -374,7 +374,7 @@
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) - Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills befo
 - [hashgraph-online/awesome-codex-plugins](https://github.com/hashgraph-online/awesome-codex-plugins) - A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace.  See live plugins at: https://hol.org/plugins/best-codex-plugins
 - [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) - A curated list of practical Codex skills for automating workflows across the Codex CLI and API.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 4,098+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [yydmq123456/job_skills](https://github.com/yydmq123456/job_skills) - 
 - [ithtelab/workbuddy-manager](https://github.com/ithtelab/workbuddy-manager) - 腾讯 CodeBuddy 账号池管理控制台，内置 OpenAI 兼容反代网关：扫码批量纳管账号、定时签到与保活、密钥分组分发、IP 与模型白名单、调用日志与用量统计；支持带签名校验的一键更新。
 - [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) - The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
